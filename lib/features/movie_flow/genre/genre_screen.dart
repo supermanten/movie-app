@@ -75,7 +75,7 @@ class _GenreScreenState extends State<GenreScreen> {
                 },
               ),
             ),
-            PrimaryButton(onPressed: widget.nextPage, text: 'Get Started'),
+            PrimaryButton(onPressed: widget.nextPage, text: 'Go '),
             const SizedBox(height: kMediumSpacing),
           ],
         ),

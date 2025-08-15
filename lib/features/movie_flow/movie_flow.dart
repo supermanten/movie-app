@@ -1,6 +1,8 @@
 import 'package:flutter/material.dart';
 import 'package:movie_app/features/movie_flow/genre/genre_screen.dart';
 import 'package:movie_app/features/movie_flow/landing/landing_screen.dart';
+import 'package:movie_app/features/movie_flow/rating/rating_screen.dart';
+import 'package:movie_app/features/movie_flow/years_back/years_back_screen.dart';
 
 class MovieFlow extends StatefulWidget {
   const MovieFlow({super.key});
@@ -40,8 +42,8 @@ class _MovieFlowState extends State<MovieFlow> {
       children: [
         LandingScreen(nextPage: nextPage, previousPage: previousPage),
         GenreScreen(previusPage: previousPage, nextPage: nextPage),
-        Scaffold(body: Container(color: Colors.green)),
-        Scaffold(body: Container(color: Colors.cyan)),
+        RatingScreen(previusPage: previousPage, nextPage: nextPage),
+        YearsBackScreen(previusPage: previousPage, nextPage: nextPage),
       ],
     );
   }
